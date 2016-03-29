@@ -12,7 +12,7 @@ Aladdin Seaifan has coded the first five methods.  Niloufar Afsariardchi has cod
 # Efficiency Test on the GPC
 The following commands are an example of how to run these tests on the GPC
 
-`$cd /src/Test/timingTest`  
+`$cd Scintillometry/src/Test/timingTest`  
 `$module load intel/15.0.2 openmpi/intel/1.6.4 gcc python`  
 `$WRITE_TO="/scratch2/p/pen/USER/" python timing.py numOfThreads numOfProcessors numOfBlocks sizeOfBlocks blockingFactor numberOfRuns`
 
