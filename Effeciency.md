@@ -37,4 +37,5 @@ Initially, we believed the cause might be because numpy's dot function are not t
 
 ![Testing threading impact on Numpy's dot function with varying matrix size](https://raw.githubusercontent.com/SeaifanAladdin/Scintillometry/master/src/Test/TestNumpy/NumpyDotSpeedTest.png)
 
-As we see from the figure above, numpy.dot does thread! However, the smaller the matrix, the less it threads. Therefore, we require our matrix to be big enough to thread properly. It might be simple to assume that the bigger the block size (m), the bigger the matrix will be when applying numpy.dot. However, this is not the case. In our methods, what directly determines how big a matrix will be when applying numpy.dot is the blocking factor (p). The blocking factor must always be smaller than the block size. It is also recommended that the block size is an integer multiple of the blocking factor. 
+As we see from the figure above, numpy.dot does thread! However, the smaller the matrix, the less it threads. Therefore, we require our matrix to be big enough to thread properly. The following plot shows the effects of threading for a bigger block size.
+![8 Blocks of size 500. Looking at the effects of threading](https://raw.githubusercontent.com/SeaifanAladdin/Scintillometry/master/src/Test/timingTest/testThreadingForLargerBlockSize.png)
